@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>fullweb</title>
+
+    <!-- (FA version-kaaga waan kaa reebay sida aad rabto) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="fullweb.css" />
+  </head>
+
+  <body>
+    <!-- ⚠️ Waxaan ka dhigay header, sababtoo ah <head> gudaha body waa khalad HTML.
+         CLASS-ka .one MA beddelin -->
+    <header class="one">
+      <div class="hr">
+        <!-- ✅ hamburger (fur) -->
+        <i class="fa-solid fa-bars"></i>
+        <!-- ✅ close (xir) -->
+        <i class="fa-solid fa-close"></i>
+      </div>
+
+      <!-- Desktop menu -->
+      <nav class="desktop">
+        <ul class="right">
+          <li><a href="#">Our Philosophy</a></li>
+          <li><a href="#">Houses</a></li>
+          <li><a href="#">Map</a></li>
+        </ul>
+
+        <h1 class="ret">Retreatm5</h1>
+
+        <ul class="left">
+          <li><a href="#">Leisure</a></li>
+          <li><a href="#">How to get there</a></li>
+          <li><a href="#">Contacts</a></li>
+        </ul>
+      </nav>
+
+      <nav class="mobile-menu">
+        <h1 class="ret">Retreatm5</h1>
+
+        <ul class="teamu">
+          <li><a href="#">Our Philosophy</a></li>
+          <li><a href="#">Houses</a></li>
+          <li><a href="#">Map</a></li>
+        </ul>
+
+        <ul class="teamu">
+          <li><a href="#">Leisure</a></li>
+          <li><a href="#">How to get there</a></li>
+          <li><a href="#">Contacts</a></li>
+        </ul>
+
+        <button id="btn1">Write with us</button>
+        <button id="btn">Learn more</button>
+      </nav>
+    </header>
+
+    <div class="center">
+      <div class="two">
+        <h1>
+          YOU CANNOT DO YOGA <br />
+          YOGA IS YOUR NATURAL STATE
+        </h1>
+        <button class="cbtn">Learn more</button>
+      </div>
+    </div>
+
+    <!-- ✅ JS (SIDII MACALINKA) -->
+    <script>
+      const hamburger = document.querySelector(".hr"); // click area
+      const mobileMenu = document.querySelector(".mobile-menu");
+      const icons = document.querySelectorAll(".hr i"); // bars + close
+
+      // default: close hidden, menu hidden
+      function closeMenu() {
+        mobileMenu.classList.remove("active");
+        document.body.style.overflow = "";
+        icons[0].style.display = "flex"; // bars
+        icons[1].style.display = "none"; // close
+      }
+
+      function openMenu() {
+        mobileMenu.classList.add("active");
+        document.body.style.overflow = "hidden";
+        icons[0].style.display = "none"; // bars
+        icons[1].style.display = "flex"; // close
+      }
+
+      // on load
+      closeMenu();
+
+      hamburger.addEventListener("click", function () {
+        if (mobileMenu.classList.contains("active")) {
+          closeMenu();
+        } else {
+          openMenu();
+        }
+      });
+
+      // ESC to close
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") closeMenu();
+      });
+    </script>
+
+
+<div class="sec2">
+  <h1 class="hofs">YOU CAN ALWAYS CONTROL WHAT GOES ON INSIDE</h1>
+ 
+</div>
+
+<!-- info bos section -->
+ <section>
+  <div class="allbox">
+  <div class="info-box1">
+    <div class="box">
+      <img src="https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-chermiti-mohamed-3049225.jpg" alt="">
+      <h3>Why you should go to yoga</h3>
+      <p> Healthy movement improves your body and clears your mind. Join our sessions and feel the difference every day.
+</p>
+<button>veiw more</button>
+    </div>
+
+    <div class="box">
+      <img src="https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-lucas-pezeta-2985098.jpg" alt="">
+      <h3>Why you should go to yoga</h3>
+      <p>Simple routines can change your body and your mindset. Give yourself time and keep showing up every day.
+</p>
+<button>veiw more</button>
+</div>
+    </div>
+<div class="info-box2">
+    <div class="box">
+      <img src="https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-lucas-pezeta-2985098.jpg" alt="">
+      <h3>Why you should go to yoga</h3>
+      <p>A healthy lifestyle starts with one small step. Move more, breathe deeper, and feel stronger each week.
+</p>
+<button>veiw more</button>
+    </div>
+
+    <div class="box">
+      <img src="https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-oluremi-adebayo-2908176.jpg" alt="">
+      <h3>Why you should go to yoga</h3>
+      <p> Train with purpose and listen to your body. Small progress each day leads to big results over time.
+</p>
+<button>veiw more</button>
+</div>
+</div>
+    </div>
+  </div>
+ </section>
+
+ <section class="perfect">
+  <div class="perfect-section">
+    <h1>Keep your body in perfect condition</h1>
+    <p>Build strength and flexibility <br>with a routine that fits your lifestyle. Improve your posture, reduce stress, <br> and boost your energy with simple daily movement. Stay consistent and you will <br>  feel the change in your body and your mindset. Train with purpose, recover well, <br>and enjoy steady progress week by week.</p>
+  </div>
+ </section>
+
+ 
+ <!-- <section class="wrote-section">
+  <div class="wrote">
+    <h1>CHOOSE YOUR CLASSES AND START YOUR <br>TRAINING</h1>
+    <button class="btn">wrote us</button>
+    
+  </div>
+ </section> -->
+
+ <section class="blog">
+  <div class="blog-txt"><h1>Blog</h1>
+  </div>
+
+  <div class="bloggrid">
+    <div class="blog1">
+      <img src="https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-andrea-piacquadio-3779750.jpg" alt="">
+      <h1>You can always control what goes on inside</h1>
+      <p>Scelerisque eu ultrices vitae auctor eu augue ut lectus.</p>
+      <button>Read more</button>
+    </div>
+
+    <div class="blog1">
+      <img src="https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-rfstudio-3820430.jpeg" alt="">
+      <h1>You can always control what goes on inside</h1>
+      <p>Scelerisque eu ultrices vitae auctor eu augue ut lectus.</p>
+      <button>Read more</button>
+    </div>
+
+    <div class="blog1">
+      <img src="https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-natalie-3759660.jpg" alt="">
+      <h1>You can always control what goes on inside</h1>
+      <p>Scelerisque eu ultrices vitae auctor eu augue ut lectus.</p>
+      <button>Read more</button>
+    </div>
+  </div>
+
+
+   <section class="wrote-section">
+  <div class="wrote">
+    <h1>CHOOSE YOUR CLASSES AND START YOUR <br>TRAINING</h1>
+    <button class="btn">wrote us</button>
+    
+  </div>
+</section>
+
+ <section class="footer">
+  <footer class="footer"><h1>
+    &copy; Copyright 2022 Mobirise - All Rights Reserved
+
+  </h1></footer>
+ </section>
+
+
+  </body>
+</html>
